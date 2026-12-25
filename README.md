@@ -4,10 +4,13 @@
 
 ### Şu an :
 
-- **Bite Routine:** Türk mutfağına özel, hesapsız ve reklamsız kalori günlüğü. Türk yemekleri ev ölçüleriyle kaydediliyor, bütün veriler telefonda kalıyor. Mağaza yayınına hazırlanıyor. · [Destek sitesi](https://caferkarabulut.github.io/bite-routine-site/)
-  `React Native` `Expo` `TypeScript` `SQLite`
-- **KelimeKutum:** Aralıklı tekrar ve oyunlaştırmayla İngilizce kelime öğrenme uygulaması.  2 kişilik ekibimizle geliştiriyoruz.
+- **KelimeKutum:** Aralıklı tekrar ve oyunlaştırmayla İngilizce kelime öğrenme uygulaması. 2 kişilik ekibimizle geliştiriyoruz. Mağazalarda yakında. · [kelimekutum.com](https://kelimekutum.com)
   `React Native` `Next.js` `.NET` `PostgreSQL`
+
+### Diğer projeler
+
+- **Bite Routine:** Türk mutfağına özel, hesapsız ve reklamsız kalori günlüğü. Türk yemekleri ev ölçüleriyle kaydediliyor, bütün veriler telefonda kalıyor.
+  `React Native` `Expo` `TypeScript` `SQLite`
 
 ### Kullandığım araçlar
 
